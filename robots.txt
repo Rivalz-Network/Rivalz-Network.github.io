@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /rivalz-network/
+Sitemap: https://rivalz-network.github.io/sitemap.xml
